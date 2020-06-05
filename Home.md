@@ -29,4 +29,5 @@ The METATRYP software consists of:
 * [Directly query database via postgreSQL](https://github.com/WHOIGit/metatryp-2.0/wiki/SQL-Query-Examples)
 ***
 When using METATRYP v. 2.0 please cite the following:
+
 [Saunders, J. K., Gaylord, D., Held, N., Symmonds, N., et al., METATRYP v 2.0: Metaproteomic Least Common Ancestor Analysis for Taxonomic Inference Using Specialized Sequence Assemblies - Standalone Software and Web Servers for Marine Microorganisms and Coronaviruses. bioRxiv 2020, 2020.2005.2020.107490.](https://www.biorxiv.org/content/10.1101/2020.05.20.107490v1)
