@@ -18,7 +18,6 @@ The METATRYP software consists of:
 2. python libraries, for processing, ingesting, and analyzing data. 
 3. command-line scripts, to act as interfaces to the python libraries and the database.
 ***
-* [Overview](https://github.com/WHOIGit/metatryp-2.0/wiki/Overview)
 * [Installation Instructions](https://github.com/WHOIGit/metatryp-2.0/wiki/Installation-Instructions)
     * [Download](https://github.com/WHOIGit/metatryp-2.0/wiki/Installation-Instructions#1-download-this-repository)
     * [Create virtual environment](https://github.com/WHOIGit/metatryp-2.0/wiki/Installation-Instructions#2-create-a-virtual-environment)
