@@ -1,0 +1,82 @@
+### 1: Digest and ingest data
+1. Run the script `bin/digest_and_ingest.sh` with FASTA proteome files you wish to digest and ingest for types **Genome**. e.g.:
+    * Add to genomes:
+	```
+	bin/digest_and_ingest.sh file1.fasta file2.fasta ...
+	```
+2. Run the script `bin/digest_and_ingest_specialized_assembly.sh` with FASTA proteome files you wish to digest and ingest for types **Specialized Assemblies**. e.g.:
+Add to specialized assemblies:
+	```
+	bin/digest_and_ingest.sh MAGfile1.fasta MAGfile2.fasta ...
+	```
+3. Run the script `bin/digest_and_ingest_metagenome.sh` with FASTA proteome files you wish to digest and ingest for types **Meta-omic Assemblies** along with annotation file for the assemblies. e.g.:
+	```
+	bin/digest_and_ingest_metagenome.sh
+	```
+
+These scripts read the FASTA files, and runs digestions on their sequences. You should see a fair amount of output as these files are processed.
+
+### 2: Query a data category for a peptide:
+* Query just one data type, here the specialized assembly type:
+   ```
+   bin/query_by_sequence.sh --sequence LSHQAIAEAIGSTR --type sa
+   ```
+* Query all data categories:
+   ```
+   bin/query_by_sequence.sh --sequence MGFPCNR --type all
+   ```
+* **data type parameters (default is genomes)**: invoke with flag `--type` in any METAYRP call.
+	* `--type g` - genomes
+	* `--type m` - meta-omic assembly
+	* `--type sa` - specialized assemblies
+	* `--type all` - all types
+
+### 3: List the taxon ids:
+1. For the **Genome** data category, list all the taxa in that category:
+```
+bin/list_taxon_ids.sh
+```
+2. For the **Specialized Assembly** data category, list all the taxa:
+```
+bin/list_specialized_assemblies.sh
+```
+3. For the **Meta-omic Assemblies** data category, list all the met-omic files loaded:
+```
+bin/?
+```
+4. For the **Meta-omic Assemblies** data category, list all the taxa loaded:
+```
+bin/?
+```
+
+### 4: Generate redundancy tables
+1. Generate redundancy tables for **Genomes**:
+	* By entering taxa in command line:
+	```
+	bin/generate_redundancy_tables.sh --taxon-ids syn8102 syn7502 syn7503 --output-dir exampleRedundancyTables
+	```
+	* By inputting a file that contains a list of taxon IDs (one taxon ID per line):
+	```
+	bin/generate_redundancy_tables.sh --taxon-id-file taxon_id_list.txt --output-dir exampleRedundancyTables
+	```
+
+2. Generate redundancy tables for **Specialized Assemblies**:
+	* By entering taxa in command line:
+	```
+	bin/generate_redundancy_tables_specialized_assembly.sh --sa-ids TARA_RED_MAG_00113 TARA_SOC_MAG_00005 --output-dir exampleRedundancyTables
+	```
+	* By inputting a file that contains a list of taxon IDs (one taxon ID per line):
+	```
+	bin/generate_redundancy_tables_specialized_assembly.sh --sa-id-file sa_id_list.txt --output-dir exampleRedundancyTables
+	```
+
+3. View resulting files in /exampleRedundancyTables
+    * counts.csv contains counts of redundant peptides
+    * union_percents.csv contains the values in counts.csv, divided by the number of unique peptides in the *union* of digestions of a taxa pair.
+    * individual_percents.csv contains the value in counts.csv, divided by the count of unique peptides in taxon A. 
+
+### 5: Remove Taxa from the Database
+If you wish to **delete** data for a given set of taxa in the database, run a command like this:
+````
+bin/clear_taxon_data.sh --taxon-ids taxa_name
+````
