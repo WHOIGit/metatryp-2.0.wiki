@@ -93,5 +93,5 @@ bin/clear_taxon_data.sh --taxon-ids taxa_name
     * You can optionally designate the output file name with flag `-o`.
     * For example:
         ```
-        ./bin/NCBI_lineage.py -f genome_lookup_taxa.csv -e user@email.com -o genome_taxa_lineages.csv
+        bin/NCBI_lineage.py -f genome_lookup_taxa.csv -e user@email.com -o genome_taxa_lineages.csv
         ```
