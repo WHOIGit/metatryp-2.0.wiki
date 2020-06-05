@@ -10,7 +10,7 @@ sudo -u postgres pg_restore  --dbname=metatryp2_proteins ./metatryp2_db_prot.bac
 ```
 4. Can now query these genomes, or add to this database by following instructions in [Quick Usage Guide](https://github.com/saitomics/metatryp/wiki/Quick-Usage-Guide). 
 
-# Taxa in the pre-built tutorial database:
+# Taxa in the pre-built tutorial database listed below and full lineages found [here](https://github.com/WHOIGit/metatryp-2.0/blob/master/Lineage_input_file_formats/taxa_tutorial_db.csv):
 * Aciduliprofundum boonei T469
 * Alcanivorax sp. DG881
 * Algoriphagus machipongonensis PR1
