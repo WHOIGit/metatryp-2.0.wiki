@@ -1,5 +1,4 @@
 * [Home](https://github.com/WHOIGit/metatryp-2.0/wiki/Home)
-* [Overview](https://github.com/WHOIGit/metatryp-2.0/wiki/Overview)
 * [Installation Instructions](https://github.com/WHOIGit/metatryp-2.0/wiki/Installation-Instructions)
     * [Download](https://github.com/WHOIGit/metatryp-2.0/wiki/Installation-Instructions#1-download-this-repository)
     * [Create virtual environment](https://github.com/WHOIGit/metatryp-2.0/wiki/Installation-Instructions#2-create-a-virtual-environment)
