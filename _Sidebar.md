@@ -1,3 +1,4 @@
+* [Home](https://github.com/WHOIGit/metatryp-2.0/wiki/Home)
 * [Overview](https://github.com/WHOIGit/metatryp-2.0/wiki/Overview)
 * [Installation Instructions](https://github.com/WHOIGit/metatryp-2.0/wiki/Installation-Instructions)
     * [Download](https://github.com/WHOIGit/metatryp-2.0/wiki/Installation-Instructions#1-download-this-repository)
@@ -11,3 +12,5 @@
     * [List taxa ids](https://github.com/WHOIGit/metatryp-2.0/wiki/Quick-Usage-Guide#3-list-the-taxon-ids)
     * [Generate redundancy tables](https://github.com/WHOIGit/metatryp-2.0/wiki/Quick-Usage-Guide#4-generate-redundancy-tables)
     * [Remove taxa from database](https://github.com/WHOIGit/metatryp-2.0/wiki/Quick-Usage-Guide#5-remove-taxa-from-the-database)
+* [Tutorial](https://github.com/WHOIGit/metatryp-2.0/wiki/Tutorial)
+    * [Taxa in Tutorial Database](https://github.com/WHOIGit/metatryp-2.0/wiki/Tutorial/_edit#taxa-in-the-pre-built-tutorial-database)
