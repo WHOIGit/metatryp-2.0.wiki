@@ -24,8 +24,7 @@ The METATRYP software consists of:
     * [Generate redundancy tables](https://github.com/WHOIGit/metatryp-2.0/wiki/Quick-Usage-Guide#4-generate-redundancy-tables)
     * [Remove taxa from database](https://github.com/WHOIGit/metatryp-2.0/wiki/Quick-Usage-Guide#5-remove-taxa-from-the-database)
 * [Tutorial](https://github.com/WHOIGit/metatryp-2.0/wiki/Tutorial)
-    * [Taxa in Example Database](https://github.com/WHOIGit/metatryp-2.0/wiki/Tutorial/_edit#taxa-in-database)
-* [Database Schema](https://github.com/WHOIGit/metatryp-2.0/wiki/Database-Schema)
+    * [Taxa in Tutorial Database](https://github.com/WHOIGit/metatryp-2.0/wiki/Tutorial/_edit#taxa-in-the-pre-built-tutorial-database)
 * [Directly query database via postgreSQL](https://github.com/WHOIGit/metatryp-2.0/wiki/SQL-Query-Examples)
 ***
 When using METATRYP v. 2.0 please cite the following:
