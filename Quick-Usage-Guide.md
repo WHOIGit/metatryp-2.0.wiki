@@ -25,7 +25,7 @@ These scripts read the FASTA files, and runs digestions on their sequences. You 
    ```
    bin/query_by_sequence.sh --sequence MGFPCNR --type all
    ```
-* **data type parameters (default is genomes)**: invoke with flag `--type` in any METAYRP call.
+* **data type parameters (default is genomes)**: invoke with flag `--type`.
 	* `--type g` - genomes
 	* `--type m` - meta-omic assembly
 	* `--type sa` - specialized assemblies
