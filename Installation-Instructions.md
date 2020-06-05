@@ -8,7 +8,7 @@ These instructions assume that you are running within a Unix operating system.
 * Create a virtual environment with conda `conda create -f environment.yml`
     * Activate the environment: `conda activate metatryp2_env`
 ### 3. Setup postgreSQL to build database from scratch.
-* PostgreSQL must already be installed on your machine. It comes pre-installed on many operating systems such as Ubuntu. 
+* PostgreSQL must already be installed on your machine. It comes pre-installed on many Linux operating systems, such as Ubuntu. 
 * If you do not have postgreSQL installed already, see: [Installation guide for postgreSQL](https://wiki.postgresql.org/wiki/Detailed_installation_guides)
 * Create a new postgreSQL user for METATRYP. User here is called `metatryp2_user`. We set the password to `peptides`.
 ```
