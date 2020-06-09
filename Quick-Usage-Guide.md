@@ -34,7 +34,7 @@ These scripts read the FASTA files, and runs digestions on their sequences. You 
 ### 3: List the taxon ids:
 1. For the **Genome** data category, list all the taxa in that category:
 ```
-bin/list_taxon_ids.sh
+bin/list_taxons.sh
 ```
 2. For the **Specialized Assembly** data category, list all the taxa:
 ```
