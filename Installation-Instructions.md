@@ -79,7 +79,7 @@ Shall the new role be a superuser? (y/n) y
 	DB_USER="metatryp2_user"
 	```
 ### 4. Add metatryp  schema to the empty database
-* If building a database from the pre-built database with 146 pre-loaded marine microbial genomes, follow instructions at: [Tutorial.](https://github.com/WHOIGit/metatryp-2.0/wiki/Tutorial)
+* If building a database from the pre-built database with 136 pre-loaded marine microbial genomes, follow instructions at: [Tutorial.](https://github.com/WHOIGit/metatryp-2.0/wiki/Tutorial)
 * **OR**, If building a database from scratch use the following:
 	```
 	$ pg_restore --dbname=metatryp2_proteins db_schema/metatryp_base_schema.backup
