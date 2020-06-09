@@ -37,7 +37,7 @@ Shall the new role be a superuser? (y/n) y
          ```
 * Create an empty postgreSQL database :
 	* While still in the postgreSQL prompt:
-	```postgres=# CREATE DATABASE metatryp_2_proteins;```
+	```postgres=# CREATE DATABASE metatryp2_proteins;```
 	* Check that the database was created successfully:
 	```postgres=# \l```
 	* Should produce similar output to the following:
