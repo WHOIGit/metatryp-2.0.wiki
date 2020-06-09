@@ -126,7 +126,3 @@ Shall the new role be a superuser? (y/n) y
 
 	metatryp2_proteins=# \q
 	```
-
-
-### 5. Run tests
- * Make sure everything is installed correctly. Run the command `./bin/run_tests.sh`. You should see a bunch of output, with the last line reading 'OK'.
