@@ -31,6 +31,12 @@ These scripts read the FASTA files, and runs digestions on their sequences. You 
 	* `--type sa` - specialized assemblies
 	* `--type all` - all types
 
+* **perform optional LCA analysis (if lineages exist in the database).
+	* `--lca`
+   ```
+   bin/query_by_sequence.sh --sequence MGFPCNR --type all --lca
+   ```
+
 ### 3: List the taxon ids:
 1. For the **Genome** data category, list all the taxa in that category:
 ```
