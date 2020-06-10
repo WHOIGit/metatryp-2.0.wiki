@@ -42,11 +42,11 @@ bin/list_specialized_assemblies.sh
 ```
 3. For the **Meta-omic Assemblies** data category, list all the met-omic files loaded:
 ```
-bin/?
+bin/list_metaomic_assemblies.sh
 ```
 4. For the **Meta-omic Assemblies** data category, list all the taxa loaded:
 ```
-bin/?
+bin/list_metaomic_assembly_taxons.sh
 ```
 
 ### 4: Generate redundancy tables
