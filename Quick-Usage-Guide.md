@@ -31,7 +31,7 @@ These scripts read the FASTA files, and runs digestions on their sequences. You 
 	* `--type sa` - specialized assemblies
 	* `--type all` - all types
 
-* **perform optional LCA analysis (if lineages exist in the database): invole with flag '--lca'.
+* **perform optional LCA analysis (if lineages exist in the database)**: invoke with flag `--lca`.
    ```
    bin/query_by_sequence.sh --sequence MGFPCNR --type all --lca
    ```
