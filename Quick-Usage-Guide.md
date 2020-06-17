@@ -100,3 +100,12 @@ bin/clear_taxon_data.sh --taxon-ids taxa_name
         ```
         bin/NCBI_lineage.py -f genome_lookup_taxa.csv -e user@email.com -o genome_taxa_lineages.csv
         ```
+3. Add taxonomic lineage information to the database:
+    * For **Genomes**, run `bin/update_taxons.sh --filepath <lineages-file.csv>`
+        * You can either upload the lineage output file from `NCBI_lineage.py` or your own lineage information following the template (maintaining same header names as the template) found [here](https://github.com/WHOIGit/metatryp-2.0/blob/master/Lineage_input_file_formats/enter_own_lineage.csv).
+    * For the **Specialized Assembly** data category, run `bin/update_specialized_assembly_taxons.sh --filepath <lineages-file.csv>`. 
+        * You can either upload the lineage output file from `NCBI_lineage.py` or your own lineage information following the template (maintaining same header names as the template) found [here](https://github.com/WHOIGit/metatryp-2.0/blob/master/Lineage_input_file_formats/enter_own_lineage.csv).
+    * For the **Meta-omic** data category, you need to upload two different files. 
+        * An *Annotation* file that includes the list of the metagenome files, the ORFs within that metagenome, and the taxons assigned to those ORFs.
+            * For meta-omic assemblies, there may be taxonomic assignments at two different levels. There may be an ORF level taxonomic assignment and a contig level taxonomic assignment. For any given ORF, METATRYP will preferentially pull the taxon info if there is a contig level assignment. If there is no contig level assignment, then the ORF level taxonomic assignment will be used.
+        * A *Lineage* file will also be input which contains the taxonomic lineage information for the taxa included within the meta-omic file. You can either input the lineages generated from `NCBI_lineage.py` or upload your own lineages using the template (maintaining same header names as the template) found [here](https://github.com/WHOIGit/metatryp-2.0/blob/master/Lineage_input_file_formats/metagenome_enter_own_lineage.csv).
