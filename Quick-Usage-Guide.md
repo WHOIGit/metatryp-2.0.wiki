@@ -35,7 +35,7 @@ These scripts read the FASTA files, and runs digestions on their sequences. You 
    ```
    bin/query_by_sequence.sh --sequence MGFPCNR --type all --lca
    ```
-
+    * For more information on adding taxonomic lineages to the database, see the [Taxonomic Lineages](https://github.com/WHOIGit/metatryp-2.0/wiki/Quick-Usage-Guide#6-least-common-ancestor-calculation) Section below.
 ### 3: List the taxon ids:
 1. For the **Genome** data category, list all the taxa in that category:
 ```
@@ -86,7 +86,7 @@ If you wish to **delete** data for a given set of taxa in the database, run a co
 bin/clear_taxon_data.sh --taxon-ids taxa_name
 ```
 
-### 6: Least Common Ancestor Calculation
+### 6: Taxonomic Lineages: Least Common Ancestor Calculation
 1. First, need to pull the taxonomic lineage information with consistent lineages. 
     * You can enter your own lineage information following the specified .csv file/header format found [here](https://github.com/WHOIGit/metatryp-2.0/blob/master/Lineage_input_file_formats/enter_own_lineage.csv) for **Genomes** and **Specialized Assemblies**, or [here](https://github.com/WHOIGit/metatryp-2.0/blob/master/Lineage_input_file_formats/metagenome_enter_own_lineage.csv) for **Meta-omic Assemblies**. 
     * Or, the python script `bin/NCBI_lineage.py` will pull that information for you using NCBI taxon ids. First, format your input data according to the format required for each data category. For **Genomes** and **Specialized Assemblies**, use the format found [here](https://github.com/WHOIGit/metatryp-2.0/blob/master/Lineage_input_file_formats/pull_NCBI_lineage.csv), and for **Meta-omic Assemblies** use the format found [here](https://github.com/WHOIGit/metatryp-2.0/blob/master/Lineage_input_file_formats/metagenome_pull_NCBI_lineage.csv). 
@@ -109,3 +109,5 @@ bin/clear_taxon_data.sh --taxon-ids taxa_name
         * An *Annotation* file that includes the list of the metagenome files, the ORFs within that metagenome, and the taxons assigned to those ORFs.
             * For meta-omic assemblies, there may be taxonomic assignments at two different levels. There may be an ORF level taxonomic assignment and a contig level taxonomic assignment. For any given ORF, METATRYP will preferentially pull the taxon info if there is a contig level assignment. If there is no contig level assignment, then the ORF level taxonomic assignment will be used.
         * A *Lineage* file will also be input which contains the taxonomic lineage information for the taxa included within the meta-omic file. You can either input the lineages generated from `NCBI_lineage.py` or upload your own lineages using the template (maintaining same header names as the template) found [here](https://github.com/WHOIGit/metatryp-2.0/blob/master/Lineage_input_file_formats/metagenome_enter_own_lineage.csv).
+4. Call the Least Common Ancestor Calculation
+    * Once the taxonomic lineages are added to the METATRYP database, you can call the LCA function on peptide queries using the flat `--lca`. See the [peptide query](https://github.com/WHOIGit/metatryp-2.0/wiki/Quick-Usage-Guide#2-query-a-data-category-for-a-peptide) section for more information on this function.
