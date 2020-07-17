@@ -82,8 +82,17 @@ bin/list_metaomic_assembly_taxons.sh
 
 ### 5: Remove Taxa from the Database
 If you wish to **delete** data for a given set of taxa in the database, run a command like this:
+1. For the **Genome** data category, remove taxa:
 ```
-bin/clear_taxon_data.sh --taxon-ids taxa_name
+bin/clear_taxon_data.sh --taxon-ids taxa_name taxa2_name
+```
+2. For the **Specialized Assembly** data category, remove taxa:
+```
+bin/clear_specialized_assembly_data.sh --taxon-ids taxa_name taxa2_name
+```
+3. For the **Meta-omic Assemblies** data category, remove taxa:
+```
+bin/clear_metaomic_data.sh --taxon-ids taxa_name taxa2_name
 ```
 
 ### 6: Taxonomic Lineages: Least Common Ancestor Calculation
