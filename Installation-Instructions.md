@@ -82,7 +82,7 @@ Shall the new role be a superuser? (y/n) y
 * If building a database from the pre-built database with 136 pre-loaded marine microbial genomes, follow instructions at: [Tutorial.](https://github.com/WHOIGit/metatryp-2.0/wiki/Tutorial)
 * **OR**, If building a database from scratch use the following:
 	```
-	$ pg_restore --dbname=metatryp2_proteins db_schema/metatryp_base_schema.backup
+        $ pg_restore --dbname=metatryp2_proteins --no-owner db_schema/metatryp_base_schema.backup
 	```
 	* Check that the database successfully imported the schema:
 	```
