@@ -117,7 +117,7 @@ bin/clear_metaomic_data.sh --taxon-ids taxa_name taxa2_name
     * For the **Meta-omic** data category, you need to upload two different files. 
         * An *Annotation* file that includes the list of the metagenome files, the ORFs within that metagenome, and the taxons assigned to those ORFs.
             * For meta-omic assemblies, there may be taxonomic assignments at two different levels. There may be an ORF level taxonomic assignment and a contig level taxonomic assignment. For any given ORF, METATRYP will preferentially pull the taxon info if there is a contig level assignment. If there is no contig level assignment, then the ORF level taxonomic assignment will be used.
-            * Run `bin/update_metaomic_annotations.sh --filepath <annotations-file.csv>` to update the annotations.
+            * Run `bin/update_metaomic_annotations.sh --filepath <annotations-file.csv>` to update the annotations.  A very basic example of an annotations file can be found [here](https://github.com/WHOIGit/metatryp-2.0/blob/master/Annotation_input_file_formats/annotation_template.csv).  Additional annotations may require additional custom scripts.
         * A *Lineage* file will also be input which contains the taxonomic lineage information for the taxa included within the meta-omic file. You can either input the lineages generated from `NCBI_lineage.py` or upload your own lineages using the template (maintaining same header names as the template) found [here](https://github.com/WHOIGit/metatryp-2.0/blob/master/Lineage_input_file_formats/metagenome_enter_own_lineage.csv).
         * Run `bin/update_metaomic_taxons.sh --filepath <lineages-file.csv>` to update the lineages.
 4. Call the Least Common Ancestor Calculation
