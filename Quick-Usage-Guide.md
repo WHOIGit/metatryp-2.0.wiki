@@ -11,7 +11,7 @@ Add to specialized assemblies:
 	```
 3. Run the script `bin/digest_and_ingest_metagenome.sh` with FASTA proteome files you wish to digest and ingest for types **Meta-omic Assemblies** along with annotation file for the assemblies. e.g.:
 	```
-	bin/digest_and_ingest_metagenome.sh
+	bin/digest_and_ingest_metagenome.sh meta-omic-file.fasta
 	```
 
 These scripts read the FASTA files, and runs digestions on their sequences. You should see a fair amount of output as these files are processed.
